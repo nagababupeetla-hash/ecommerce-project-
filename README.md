@@ -1,7 +1,7 @@
 # E-commerce Microservices Platform
 
 A real-world e-commerce application built using .NET 10
-and deployed using DevOps technologies.
+and deployed using modern DevOps technologies.
 
 ## Microservices
 
@@ -22,3 +22,16 @@ and deployed using DevOps technologies.
 - AWS
 - Prometheus
 - Grafana
+
+## Architecture
+
+Each microservice will be independently developed,
+built, containerized, and deployed.
+
+## Project Structure
+
+- src/ - Microservices source code
+- tests/ - Automated tests
+- infrastructure/ - Infrastructure configuration
+- helm/ - Helm charts
+- docs/ - Project documentation
